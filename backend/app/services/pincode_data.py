@@ -18,7 +18,7 @@ COLUMN_ALIASES = {
     "divisionname": ["divisionname", "division"],
     "regionname": ["regionname", "region"],
     "circlename": ["circlename", "circle"],
-    "taluk": ["taluk", "taluka", "tehsil", "mandal"],
+    "taluk": ["taluk", "taluka", "tehsil", "mandal", "area"],
     "districtname": ["districtname", "district"],
     "statename": ["statename", "state"],
     "latitude": ["latitude", "lat"],
